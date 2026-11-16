@@ -136,8 +136,43 @@
   </div>
 </footer>
 
-<script id="repo-data" type="application/json">
-[
+<script id="repo-data" type="application/json">[
+  {
+    "id": "aicpa-soc2-tsc-2027-exposure-draft",
+    "dateFound": "2026-11-03",
+    "publishedDate": "October 28, 2026 (exposure draft — proposed; comments due January 15, 2027; would apply to SOC 2 engagements beginning on or after December 31, 2027, early adoption permitted)",
+    "source": "AICPA",
+    "category": "Cybersecurity",
+    "guidanceType": "Framework Change",
+    "title": "AICPA proposes updated 2027 SOC 2 Trust Services Criteria, adding AI governance points of focus",
+    "url": "https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "Vendor/Third-Party Risk",
+      "AI / Emerging Technology Governance"
+    ],
+    "impactAssessment": "The AICPA released an exposure draft restructuring the SOC 2 Trust Services Criteria (merging, removing and rewording criteria) and adding points of focus on AI governance, model monitoring, prompt manipulation, data poisoning and training-data management. This is proposed only; current SOC 2 reports still use the existing criteria and nothing changes for reports issued in the 2027 filing season. It matters to accounting clients mainly through vendor oversight, since cloud tax, practice-management and AI tools they rely on deliver SOC 2 reports that will eventually be mapped to the new criteria.",
+    "suggestedAuditProgramChanges": "No dedicated audit step needed at this time. Track the final standard; once adopted, update the vendor-oversight step (Safeguards Rule 314.4(f)) so that SOC 2 report reviews recognize the new criteria structure and check whether AI-enabled vendors' reports cover the new AI points of focus.",
+    "clientReadinessAdvisory": "No proactive outreach needed at this time; this is a proposal, not a requirement. For clients adopting AI tools that touch client tax data, it is good practice to start asking those vendors for current SOC 2 reports and how they address AI-specific risks."
+  },
+  {
+    "id": "nist-cswp-50-small-business-non-employer-final",
+    "dateFound": "2026-11-03",
+    "publishedDate": "November 2, 2026 (final; supersedes NIST IR 7621 Rev. 1 of Nov 3, 2016; drafts released April 14, 2026, following earlier IR 7621 Rev. 2 drafts)",
+    "source": "NIST",
+    "category": "Cybersecurity",
+    "guidanceType": "Framework Guidance",
+    "title": "NIST finalizes CSWP 50, Small Business Cybersecurity: Non-Employer Firms (supersedes NIST IR 7621 Rev. 1)",
+    "url": "https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "WISP / Governance",
+      "Risk Assessment"
+    ],
+    "impactAssessment": "NIST published the final CSWP 50, which explains small-business cybersecurity fundamentals in plain language using the NIST Cybersecurity Framework 2.0, aimed at owner-only (non-employer) businesses. It formally supersedes NIST IR 7621 Rev. 1, the small-business reference already tracked in this dashboard and commonly cited alongside IRS Pub 4557. It is voluntary guidance and creates no new legal requirement, but it is a well-matched baseline for solo tax preparers and bookkeepers, many of whom qualify for the Safeguards Rule small-institution exemption yet still need a WISP.",
+    "suggestedAuditProgramChanges": "Update audit program references and workpaper templates that cite NIST IR 7621 Rev. 1 to cite NIST CSWP 50 instead. For sole-practitioner engagements, consider using the CSWP 50 / CSF 2.0 function structure (Govern, Identify, Protect, Detect, Respond, Recover) as an optional crosswalk when assessing WISP completeness; no change to Safeguards Rule test steps.",
+    "clientReadinessAdvisory": "No urgent outreach needed; this is good practice, not a legal requirement. When renewing or reviewing WISPs with solo-practitioner clients, point them to CSWP 50 as a free, current plain-language reference alongside IRS Pub 5708."
+  },
   {
     "id": "cisa-aa26-293a-safepay-ransomware",
     "dateFound": "2026-10-26",
@@ -406,12 +441,10 @@
     "suggestedAuditProgramChanges": "No dedicated audit step needed at this time; accept a 7621-based risk assessment as evidence for the written risk assessment element.",
     "clientReadinessAdvisory": "No proactive outreach needed at this time; offer a 7621-based risk assessment worksheet when a client needs a starting point."
   }
-]
-</script>
+]</script>
 
-<script id="repo-meta" type="application/json">
-{
-  "lastChecked": "2026-10-26T12:55:00Z",
+<script id="repo-meta" type="application/json">{
+  "lastChecked": "2026-11-10T00:32:49Z",
   "sourcesMonitored": [
     "FTC",
     "IRS",
@@ -430,10 +463,19 @@
       "date": "2026-10-26T12:55:00Z",
       "newItems": 2,
       "note": "Added CISA's SafePay ransomware advisory (AA26-293A, Oct 20) and the IRS IR-2026-127 IP PIN reminder (Oct 22); reviewed and skipped the FTC Safeguards PRA renewal notice (Aug 25, already covered by the breach-notification entry), IRS Tax Pro Awareness Week (IR-2026-124) and Cybersecurity Month (IR-2026-119) recaps, and Michigan SB 360, which is still pending in House committee."
+    },
+    {
+      "date": "2026-11-03T00:55:00Z",
+      "newItems": 2,
+      "note": "Added the AICPA 2027 SOC 2 Trust Services Criteria exposure draft (Oct 28, proposed) and NIST's final CSWP 50 for non-employer small businesses (Nov 2), which supersedes the tracked NIST IR 7621 Rev. 1 entry (kept for history); reviewed and skipped the Form W-12 October 2026 revision (line 11 WISP acknowledgment unchanged; only ID.me/admin changes), IRS releases since IR-2026-127 (none security-related), a CISA nation-state espionage advisory with no accounting angle, and Michigan SB 360 (no new action found)."
+    },
+    {
+      "date": "2026-11-10T00:32:49Z",
+      "newItems": 0,
+      "note": "No new qualifying items: reviewed and skipped IRS IR-2026-130 PTIN renewal reminder (Nov 4; no WISP/W-12 security change, already covered by the Form W-12 entry), IR-2026-134 Tax Pro Account business payments (Nov 6; no security control angle), NIST's Nov 2026 news item on CSWP 50 (already tracked), no new FTC Safeguards actions or CISA advisories with an accounting angle since AA26-293A, and Michigan SB 360 (still pending in committee) plus unrelated SB 1077/HB 6140."
     }
   ]
-}
-</script>
+}</script>
 
 <script>
 const $ = id => document.getElementById(id);
