@@ -136,7 +136,64 @@
   </div>
 </footer>
 
-<script id="repo-data" type="application/json">[
+<script id="repo-data" type="application/json">
+[
+  {
+    "id": "cisa-alert-2026-11-30-agentic-offensive-frameworks",
+    "dateFound": "2026-12-07",
+    "publishedDate": "November 30, 2026 (CISA Alert, final as published; Canadian Centre for Cyber Security contributed; guidance, not a legal requirement)",
+    "source": "CISA",
+    "category": "Cybersecurity",
+    "guidanceType": "Advisory",
+    "title": "CISA Alert: Defending Against Malicious Use of Agentic Offensive Frameworks (AI-driven automated intrusions)",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "Access Control",
+      "Vulnerability Management",
+      "Incident Response"
+    ],
+    "impactAssessment": "CISA reports threat actors using LLM-driven 'agentic offensive frameworks' (e.g., ARTEX, PentAGI, HexStrike) to run intrusions at much greater speed and scale; it stresses the tactics and targeted vulnerabilities are unchanged, so small firms with exposed remote-access portals, unpatched systems or legacy authentication face more frequent, faster attempts. Its recommended actions (reduce internet exposure, prompt patching, phishing-resistant MFA and removal of legacy authentication, least privilege, centralized tamper-protected logging, rehearsed incident response) map directly onto existing FTC Safeguards Rule 314.4 elements rather than adding new obligations.",
+    "suggestedAuditProgramChanges": "Within existing MFA and vulnerability-management steps, add a check that legacy authentication protocols (e.g., basic auth/IMAP/POP on Microsoft 365 or Google Workspace) are disabled and note whether MFA is phishing-resistant for admin and remote-access accounts; for the incident-response step, ask whether logs are retained outside the systems being monitored and whether the IR plan has been exercised in the past year.",
+    "clientReadinessAdvisory": "Good practice, not a new legal requirement: suggest clients review internet-facing remote access (RDP, VPN, firewall admin portals), turn off legacy sign-in methods, and move administrators to phishing-resistant MFA (security keys or passkeys) ahead of filing season. MFA itself is already required under the FTC Safeguards Rule; the phishing-resistant form is CISA's recommendation."
+  },
+  {
+    "id": "cisa-alert-2026-11-17-java4shell-cve-2026-114938",
+    "dateFound": "2026-12-07",
+    "publishedDate": "November 17, 2026 (CISA Alert, final as published; Oracle Critical Security Patch Update, November 2026)",
+    "source": "CISA",
+    "category": "Cybersecurity",
+    "guidanceType": "Advisory",
+    "title": "CISA Alert: Critical Java Vulnerability (\"Java4Shell\", CVE-2026-114938) Requires Immediate Patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "Vulnerability Management",
+      "Asset Inventory"
+    ],
+    "impactAssessment": "A critical memory-corruption flaw in the HotSpot JVM's Base64 decoder can allow unauthenticated remote code execution. CISA specifically warns that Java runtimes are often bundled inside third-party applications, appliances and container images and may not appear as separate entries in software inventories, which is a common blind spot in small accounting and tax offices running desktop line-of-business, document-management or scanning software.",
+    "suggestedAuditProgramChanges": "For engagements in fieldwork now, add a one-time inquiry/inspection that the client has identified Java runtimes (including those bundled in third-party applications) and applied the November 2026 Oracle and vendor patches, prioritizing internet-facing systems; consider adding 'bundled runtimes' as a standing attribute in the software-inventory test under Safeguards Rule 314.4(c).",
+    "clientReadinessAdvisory": "Time-sensitive good practice: ask clients' IT providers to confirm they have found and patched Java on workstations, servers and vendor-supplied applications, and to check with vendors of tax, document-management and scanning software for updated builds. Not a new legal requirement, but unpatched known critical vulnerabilities weigh against a firm under the Safeguards Rule's risk-assessment and vulnerability-management elements."
+  },
+  {
+    "id": "irs-ir-2026-145-tax-security-awareness-week-pause-verify-report",
+    "dateFound": "2026-12-01",
+    "publishedDate": "November 30, 2026 (IR-2026-145; kicks off National Tax Security Awareness Week, Nov 30 - Dec 4, 2026; guidance/awareness release, not a new legal requirement)",
+    "source": "IRS",
+    "category": "Cybersecurity",
+    "guidanceType": "Advisory",
+    "title": "IRS and Security Summit urge tax pros to \"Pause. Verify. Report.\" - warns of voice cloning and personalized scams, urges monitoring of EFIN, PTIN and Tax Pro Account activity",
+    "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "Security Awareness / Training",
+      "Identity & Account Monitoring",
+      "Incident Response"
+    ],
+    "impactAssessment": "Ahead of the 2027 filing season, the IRS and Security Summit name two concrete points for tax professionals: impersonation scams now use voice cloning and personalized messages, and firms should watch their EFIN, PTIN and Tax Pro Account filing activity for unexpected changes, reporting any breach quickly. It reinforces existing Safeguards Rule and Pub 4557/5708 expectations rather than creating a new requirement.",
+    "suggestedAuditProgramChanges": "In the security-awareness test step, check that phishing/BEC training and call-back verification procedures cover voice-cloned or deepfake requests (e.g., urgent payment or credential requests by phone). In the incident-response/monitoring step, ask for evidence the firm periodically reviews EFIN e-file application/returns-filed counts, PTIN activity and Tax Pro Account changes.",
+    "clientReadinessAdvisory": "Good-practice outreach before January: remind tax-prep and bookkeeping clients to set an out-of-band verification rule for any voice or email request involving money, credentials or client data, to check weekly EFIN/PTIN filing counts during filing season, and to know how to report a compromise to their IRS Stakeholder Liaison. Not a new legal requirement; supports existing WISP obligations."
+  },
   {
     "id": "aicpa-soc2-tsc-2027-exposure-draft",
     "dateFound": "2026-11-03",
@@ -441,10 +498,12 @@
     "suggestedAuditProgramChanges": "No dedicated audit step needed at this time; accept a 7621-based risk assessment as evidence for the written risk assessment element.",
     "clientReadinessAdvisory": "No proactive outreach needed at this time; offer a 7621-based risk assessment worksheet when a client needs a starting point."
   }
-]</script>
+]
+</script>
 
-<script id="repo-meta" type="application/json">{
-  "lastChecked": "2026-11-10T00:32:49Z",
+<script id="repo-meta" type="application/json">
+{
+  "lastChecked": "2026-12-07T13:37:46Z",
   "sourcesMonitored": [
     "FTC",
     "IRS",
@@ -473,9 +532,30 @@
       "date": "2026-11-10T00:32:49Z",
       "newItems": 0,
       "note": "No new qualifying items: reviewed and skipped IRS IR-2026-130 PTIN renewal reminder (Nov 4; no WISP/W-12 security change, already covered by the Form W-12 entry), IR-2026-134 Tax Pro Account business payments (Nov 6; no security control angle), NIST's Nov 2026 news item on CSWP 50 (already tracked), no new FTC Safeguards actions or CISA advisories with an accounting angle since AA26-293A, and Michigan SB 360 (still pending in committee) plus unrelated SB 1077/HB 6140."
+    },
+    {
+      "date": "2026-11-16T14:49:43Z",
+      "newItems": 0,
+      "note": "No new qualifying items: reviewed and skipped IRS releases IR-2026-135 to IR-2026-139 (Nov 10-13; tax-law, ETAAC appointments and financial report with no security-control angle), no new FTC Safeguards Rule amendments or enforcement actions, CISA's Nov 9-13 routine KEV catalog additions and ICS advisories with no accounting-specific angle, NIST's CSWP 50 news item (already tracked), no new AICPA SOC/cybersecurity guidance beyond the tracked 2027 TSC exposure draft, and Michigan SB 360 (no new action found)."
+    },
+    {
+      "date": "2026-11-23T15:29:48Z",
+      "newItems": 0,
+      "note": "No new qualifying items: reviewed and skipped IRS IR-2026-140 to IR-2026-143 (Nov 16-18; taxpayer filing-season reminder, VITA/TCE grants, IRSAC report and retirement rules with no tax-pro security-control angle), IRS Pub 5084 Congressional Update (Rev. 11-2026), which only recaps the Oct 1 Security Summit Tax Tip 2026-72, no new FTC Safeguards Rule amendments or enforcement actions, no new CISA joint advisories with an accounting angle since AA26-293A, no new AICPA SOC/cybersecurity guidance beyond the tracked 2027 TSC exposure draft, NIST's CSWP 50 (already tracked), and Michigan SB 360 (no new action found)."
+    },
+    {
+      "date": "2026-12-01T01:30:00Z",
+      "newItems": 1,
+      "note": "Added IRS IR-2026-145 (Nov 30; National Tax Security Awareness Week, voice-cloning scams and EFIN/PTIN/Tax Pro Account monitoring); reviewed and skipped IR-2026-144 (interest rates, no security angle), the IRS NTSAW 2026 program page (same campaign, links existing Pubs 5708/5293), no new FTC Safeguards amendments or enforcement, no new AICPA guidance beyond the tracked 2027 TSC exposure draft, NIST CSWP 50 (already tracked), and Michigan SB 360 (no new action); CISA's Nov 17 'Critical Java Vulnerability' and Nov 30 'Agentic Offensive Frameworks' alerts could not be retrieved for verification and should be re-checked next run."
+    },
+    {
+      "date": "2026-12-07T13:37:46Z",
+      "newItems": 2,
+      "note": "Added CISA's Nov 30 Agentic Offensive Frameworks alert and Nov 17 Java4Shell (CVE-2026-114938) alert, both carried over from last run for verification; reviewed and skipped IRS Tax Tip 2026-86 (Dec 3, NTSAW recap of the tracked IR-2026-145) and IR-2026-146 to IR-2026-148 (no tax-pro security angle), the AICPA Nov 17 exposure draft on 2027 SOC 2 Description Criteria (companion to the tracked 2027 TSC exposure draft, same Jan 15, 2027 comment deadline), CISA routine KEV additions, no new FTC Safeguards amendments or enforcement, NIST CSWP 50 (already tracked), and Michigan SB 360 (still in House Government Operations committee since Aug 26, 2025)."
     }
   ]
-}</script>
+}
+</script>
 
 <script>
 const $ = id => document.getElementById(id);
