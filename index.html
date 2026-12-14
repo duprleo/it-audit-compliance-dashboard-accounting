@@ -136,8 +136,25 @@
   </div>
 </footer>
 
-<script id="repo-data" type="application/json">
-[
+<script id="repo-data" type="application/json">[
+  {
+    "id": "cisa-alert-2026-12-10-nemesiis-aspnet-iis",
+    "dateFound": "2026-12-14",
+    "publishedDate": "December 10, 2026 (CISA Alert, final as published; updated Dec 11, 2026 to add CVE-2026-105519; CVE-2026-142748 added to KEV Dec 9, 2026 and flagged as known to be used in ransomware campaigns)",
+    "source": "CISA",
+    "category": "Cybersecurity",
+    "guidanceType": "Advisory",
+    "title": "CISA Alert: Critical ASP.NET/.NET Framework vulnerabilities on IIS (\"NemesIIS\", CVE-2026-142748, plus CVE-2026-105519) require immediate patching",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "relevance": "Medium",
+    "affectedAuditAreas": [
+      "Vulnerability & Patch Management",
+      "Network Security / External Exposure"
+    ],
+    "impactAssessment": "CISA reports that NemesIIS lets an unauthenticated attacker run code on an IIS/ASP.NET server with a crafted HTTP request, affecting .NET Framework 3.5 and 4.6.2 through 4.8.1, including default applications; it is actively exploited and linked to ransomware. Accounting firms that host anything on Windows IIS facing the internet (client portals, on-premises document or practice-management web front ends, remote-access web pages) are directly exposed, while firms that are fully cloud-hosted are largely unaffected. It is a concrete test case for the Safeguards Rule's vulnerability-management and patch-cadence expectations rather than a new requirement.",
+    "suggestedAuditProgramChanges": "For current engagements, add a targeted inquiry and evidence request: list any internet-facing Windows/IIS servers and show the December 2026 .NET Framework/IIS updates (or vendor mitigations) were applied, with dates. Use the result as a sample item when testing whether the firm's patch process meets its own WISP timelines for actively exploited (KEV) flaws.",
+    "clientReadinessAdvisory": "Proactively contact clients that host their own client portal or other web applications on Windows servers to confirm patching was completed (or the server was taken offline) and to check logs for signs of compromise since early December. This is good practice and supports the Safeguards Rule's general security-program requirement; no new legal obligation was created by the alert."
+  },
   {
     "id": "cisa-alert-2026-11-30-agentic-offensive-frameworks",
     "dateFound": "2026-12-07",
@@ -498,12 +515,10 @@
     "suggestedAuditProgramChanges": "No dedicated audit step needed at this time; accept a 7621-based risk assessment as evidence for the written risk assessment element.",
     "clientReadinessAdvisory": "No proactive outreach needed at this time; offer a 7621-based risk assessment worksheet when a client needs a starting point."
   }
-]
-</script>
+]</script>
 
-<script id="repo-meta" type="application/json">
-{
-  "lastChecked": "2026-12-07T13:37:46Z",
+<script id="repo-meta" type="application/json">{
+  "lastChecked": "2026-12-14T13:36:17Z",
   "sourcesMonitored": [
     "FTC",
     "IRS",
@@ -552,10 +567,14 @@
       "date": "2026-12-07T13:37:46Z",
       "newItems": 2,
       "note": "Added CISA's Nov 30 Agentic Offensive Frameworks alert and Nov 17 Java4Shell (CVE-2026-114938) alert, both carried over from last run for verification; reviewed and skipped IRS Tax Tip 2026-86 (Dec 3, NTSAW recap of the tracked IR-2026-145) and IR-2026-146 to IR-2026-148 (no tax-pro security angle), the AICPA Nov 17 exposure draft on 2027 SOC 2 Description Criteria (companion to the tracked 2027 TSC exposure draft, same Jan 15, 2027 comment deadline), CISA routine KEV additions, no new FTC Safeguards amendments or enforcement, NIST CSWP 50 (already tracked), and Michigan SB 360 (still in House Government Operations committee since Aug 26, 2025)."
+    },
+    {
+      "date": "2026-12-14T13:36:17Z",
+      "newItems": 1,
+      "note": "Added CISA's Dec 10 NemesIIS ASP.NET/IIS alert (CVE-2026-142748, KEV, ransomware-linked); reviewed and skipped IRS IR-2026-146 to IR-2026-151 (Dec 2-11; taxpayer-facing or tax-law items with no tax-pro security angle), the AICPA SOC 2 + AIUC-1 AI assurance offering (Oct 19 announcement plus a Dec CPE webcast, an assurance product rather than guidance), CISA routine KEV additions and ICS advisories, no new FTC Safeguards amendments or enforcement (the Safeguards Rule PRA clearance expires Dec 31, 2026 with no new rule change), NIST CSWP 50 (already tracked), and Michigan SB 360-364 (still awaiting House action)."
     }
   ]
-}
-</script>
+}</script>
 
 <script>
 const $ = id => document.getElementById(id);
